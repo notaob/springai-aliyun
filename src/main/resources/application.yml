@@ -1,0 +1,7 @@
+spring:
+  ai:
+    dashscope:
+      agent:
+        app-id: ${APP_ID}
+      api-key: ${DASHSCOPE_API_KEY}
+
